@@ -92,7 +92,7 @@ export const Mod01_StudentWorkspace: React.FC = () => {
       {/* 16. Top Dark Address Bar (shows current URL & switch counters) */}
       <div
         style={{
-          backgroundColor: '#0f172a',
+          backgroundColor: '#200baaf3',
           color: '#ffffff',
           padding: '10px 14px',
           display: 'flex',
